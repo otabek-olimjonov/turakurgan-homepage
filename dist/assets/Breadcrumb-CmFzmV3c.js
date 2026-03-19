@@ -1,0 +1,6 @@
+import{c,j as a,C as m,L as o,a as h}from"./index-Bw05vC8X.js";import{J as i}from"./JsonLd-Ctp-3IDD.js";import{S as p}from"./SEOHead-CPwjDutr.js";/**
+ * @license lucide-react v0.468.0 - ISC
+ *
+ * This source code is licensed under the ISC license.
+ * See the LICENSE file in the root directory of this source tree.
+ */const x=c("House",[["path",{d:"M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8",key:"5wwlr5"}],["path",{d:"M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z",key:"1d0kgt"}]]);function g({items:r,className:l}){const t=[{label:"Bosh sahifa",href:"/"},...r],n={"@context":"https://schema.org","@type":"BreadcrumbList",itemListElement:t.map((e,s)=>({"@type":"ListItem",position:s+1,name:e.label,...e.href?{item:`${p}${e.href}`}:{}}))};return a.jsxs(a.Fragment,{children:[a.jsx(i,{data:n}),a.jsx("nav",{"aria-label":"Breadcrumb",className:h("flex items-center gap-1 text-sm text-gray-500",l),children:t.map((e,s)=>a.jsxs("span",{className:"flex items-center gap-1",children:[s>0&&a.jsx(m,{size:14,className:"text-gray-400 shrink-0"}),s===0&&a.jsx(x,{size:14,className:"shrink-0"}),e.href&&s<t.length-1?a.jsx(o,{to:e.href,className:"hover:text-primary transition-colors",children:e.label}):a.jsx("span",{className:"text-gray-800 font-medium truncate max-w-[200px]",children:e.label})]},s))})]})}export{g as B};

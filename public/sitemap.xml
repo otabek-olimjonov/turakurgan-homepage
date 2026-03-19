@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://toraqorgon.uz/sitemap-pages.xml</loc>
+    <lastmod>2025-01-01</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://toraqorgon.uz/sitemap-news.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://toraqorgon.uz/sitemap-tourism.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://toraqorgon.uz/sitemap-events.xml</loc>
+  </sitemap>
+</sitemapindex>

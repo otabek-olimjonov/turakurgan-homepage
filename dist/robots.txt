@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard/
+Disallow: /auth/
+Disallow: /qidiruv
+
+Sitemap: https://toraqorgon.uz/sitemap.xml
+Sitemap: https://toraqorgon.uz/sitemap-news.xml
+Sitemap: https://toraqorgon.uz/sitemap-tourism.xml
+Sitemap: https://toraqorgon.uz/sitemap-events.xml
